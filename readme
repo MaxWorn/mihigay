@@ -1,0 +1,11 @@
+App „Userscripts“ aus dem App Store installieren
+Safari → Einstellungen → Erweiterungen
+„Userscripts“ aktivieren und für Webseiten erlauben (ich habe es provisorisch für alle Seiten erlaubt)
+In der App ein neues JavaScript-Projekt anlegen
+Den Code von hier einfügen und speichern (ohne Anführungszeichen):
+
+Oben links neben der Suchleiste in Safari auf das Userscripts-Symbol klicken
+Das neu erstellte Projekt einmal antippen → Symbol wird grün (aktiv)
+Wenn man jetzt auf der Coupon-Seite neu lädt, sieht man nach ein paar Sekunden, wie nach und nach die Coupons automatisch aktiviert werden.
+
+Unter Windows sollte es vermutlich auch funktionieren, indem man denselben Code in Chrome oder Edge in die Entwicklertools (F12) → Konsole einfügt und ausführt. Alternativ natürlich über Tampermonkey.
